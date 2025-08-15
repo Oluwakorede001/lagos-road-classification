@@ -88,7 +88,7 @@ By **addressing imbalance** and validating results beyond accuracy (e.g., **prec
 
 ## Installation
 ```bash
-git clone https://github.com/<your-username>/lagos-road-classification.git
+git clone https://github.com/Oluwakorede001/lagos-road-classification.git
 cd lagos-road-classification
 pip install -r requirements.txt
 
